@@ -1,0 +1,5 @@
+name: owasp_security_audit
+title: OWASP 安全審核 OWASP Security Audit
+description: 按 OWASP Top 10 審核自己擁有或獲授權嘅程式碼安全，唯讀優先、逐項驗證發現。
+category: Security
+include_in_prompt: true
